@@ -1,6 +1,9 @@
 # Lamborghini Garage
 
-Aplicativo React Native para visualizar modelos de carros Lamborghini.
+Aplicativo mobile desenvolvido em React Native chamado **Lamborghini Garage**.  
+O objetivo é apresentar modelos de carros da Lamborghini, exibindo detalhes como nome, preço e imagem de cada veículo.  
+O usuário pode navegar entre diferentes modelos, visualizar informações e simular uma compra.  
+O design é moderno, com destaque para a identidade visual da marca Lamborghini, e o código está organizado em componentes reutilizáveis, facilitando manutenção e expansão futura.
 
 ## Pré-requisitos
 
@@ -43,6 +46,4 @@ npm run web
 
 Pull requests são bem-vindos!
 
-## Licença
-
-MIT
+##
